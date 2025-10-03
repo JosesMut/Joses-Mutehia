@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>Meru Dairy | Job Opportunities</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="" name="keywords">
+    <meta content="" name="description">
+
+    <!-- Favicon -->
+    <link href="img/favicon.ico" rel="icon">
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@700&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet">   
+
+    <!-- Icon Font Stylesheet -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Libraries Stylesheet -->
+    <link href="lib/animate/animate.min.css" rel="stylesheet">
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+    <link href="lib/lightbox/css/lightbox.min.css" rel="stylesheet">
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Template Stylesheet -->
+    <link href="css/style.css" rel="stylesheet">
+    
+    <style>
+        /* Custom styles for job opportunities page */
+        .hero-section {
+            background: #0d6efd;
+            padding: 100px 0;
+            color: white;
+            text-align: center;
+        }
+        
+        .about-section {
+            padding: 80px 0;
+            background-color: white;
+        }
+        
+        .section-title {
+            color: #0d6efd;
+            font-weight: 700;
+            margin-bottom: 20px;
+            position: relative;
+            display: inline-block;
+        }
+        
+        .section-title:after {
+            content: '';
+            position: absolute;
+            width: 50%;
+            height: 3px;
+            background-color: #0d6efd;
+            bottom: -10px;
+            left: 0;
+        }
+        
+        .job-opportunities {
+            background-color: #f8f9fa;
+            padding: 80px 0;
+        }
+        
+        .job-card {
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+            padding: 25px;
+            margin-bottom: 25px;
+            border-left: 4px solid #0d6efd;
+            transition: transform 0.3s;
+        }
+        
+        .job-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .job-title {
+            color: #0d6efd;
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+        
+        .job-meta {
+            display: flex;
+            gap: 15px;
+            margin-bottom: 15px;
+            flex-wrap: wrap;
+        }
+        
+        .job-meta-item {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            color: #6c757d;
+            font-size: 0.9rem;
+        }
+        
+        .job-meta-item i {
+            color: #0d6efd;
+        }
+        
+        .job-description {
+            color: #333;
+            margin-bottom: 15px;
+        }
+        
+        .apply-btn {
+            background-color: #0d6efd;
+            color: white;
+            border: none;
+            padding: 8px 20px;
+            border-radius: 4px;
+            font-weight: 500;
+            transition: background-color 0.3s;
+        }
+        
+        .apply-btn:hover {
+            background-color: #0b5ed7;
+            color: white;
+        }
+        
+        .no-jobs {
+            text-align: center;
+            padding: 40px;
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+        }
+        
+        .no-jobs i {
+            font-size: 3rem;
+            color: #6c757d;
+            margin-bottom: 15px;
+        }
+        
+        .updates-section {
+            padding: 80px 0;
+            background-color: white;
+        }
+        
+        .social-updates {
+            background-color: #f8f9fa;
+            border-radius: 8px;
+            padding: 30px;
+            text-align: center;
+        }
+        
+        .social-icons {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 20px;
+        }
+        
+        .social-icon {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 50px;
+            height: 50px;
+            background-color: #0d6efd;
+            color: white;
+            border-radius: 50%;
+            font-size: 1.2rem;
+            transition: transform 0.3s;
+        }
+        
+        .social-icon:hover {
+            transform: translateY(-3px);
+            color: white;
+        }
+        
+        .value-box {
+            background-color: white;
+            border-radius: 8px;
+            padding: 25px;
+            text-align: center;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+            height: 100%;
+            border-top: 4px solid #0d6efd;
+        }
+        
+        .value-icon {
+            font-size: 2.5rem;
+            color: #0d6efd;
+            margin-bottom: 15px;
+        }
+        
+        .stat-number {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: #0d6efd;
+            margin-bottom: 5px;
+        }
+        
+        .stat-label {
+            color: #6c757d;
+            font-weight: 500;
+        }
+        
+        .alert-notice {
+            background-color: #e7f1ff;
+            border-left: 4px solid #0d6efd;
+            padding: 15px;
+            margin-bottom: 25px;
+            border-radius: 4px;
+        }
+        
+        .icon-display {
+            background: #e8f2ff;
+            border-radius: 50%;
+            width: 80px;
+            height: 80px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+        }
+        
+        .icon-display i {
+            font-size: 2.5rem;
+            color: #0d6efd;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Spinner Start -->
+    <div id="spinner" class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
+        <div class="spinner-border text-primary" role="status" style="width: 3rem; height: 3rem;"></div>
+    </div>
+    <!-- Spinner End -->
+
+    <!-- Topbar Start -->
+    <div class="container-fluid px-0" style="background-color: #0d6efd !important;">
+        <div class="row g-0 d-none d-lg-flex" style="background-color: #0d6efd !important;">
+            <div class="col-lg-6 ps-5 text-start" style="background-color: #0d6efd !important;">
+                <div class="h-100 d-inline-flex align-items-center text-light" style="background-color: #0d6efd !important;">
+                    <span>Follow Us:</span>
+                    <a class="btn btn-link text-light" href=""><i class="fab fa-facebook-f"></i></a>
+                    <a class="btn btn-link text-light" href=""><i class="fab fa-twitter"></i></a>
+                    <a class="btn btn-link text-light" href=""><i class="fab fa-linkedin-in"></i></a>
+                    <a class="btn btn-link text-light" href=""><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            <div class="col-lg-6 text-end" style="background-color: #0d6efd !important;">
+                <div class="h-100 d-inline-flex align-items-center text-light py-2 px-4" style="background-color: #0d6efd !important;">
+                    <span class="me-2 fw-semi-bold"><i class="fa fa-phone-alt me-2"></i>Call Us:</span>
+                    <span>+254 710 901 376</span>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Topbar End -->
+
+    <!-- Navbar Start -->
+    <nav class="navbar navbar-expand-lg bg-white navbar-light sticky-top px-4 px-lg-5">
+        <a href="index.html" class="navbar-brand d-flex align-items-center">
+            <!-- YOUR LOGO REMAINS EXACTLY AS IT WAS -->
+            <img style="width: 70px;" src="img/logo.png" alt="Meru Dairy">
+        </a>
+        <button type="button" class="navbar-toggler me-0" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarCollapse">
+            <div class="navbar-nav ms-auto p-4 p-lg-0">
+                <a href="index.html" class="nav-item nav-link">Home</a>
+                <a href="about.html" class="nav-item nav-link">About</a>
+                <a href="service.html" class="nav-item nav-link">Services</a>
+                <a href="product.html" class="nav-item nav-link">Products</a>
+                <div class="nav-item dropdown">
+                    <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Pages</a>
+                    <div class="dropdown-menu bg-light m-0">
+                        <a href="gallery.html" class="dropdown-item">Gallery</a>
+                        <a href="feature.html" class="dropdown-item">Features</a>
+                        <a href="testimonial.html" class="dropdown-item">Testimonial</a>
+                    </div>
+                </div>
+                <a href="contact.html" class="nav-item nav-link">Contact</a>
+                <a href="Job Opportunities.html" class="nav-item nav-link active">Job Opportunities</a>
+            </div>
+            <div class="border-start ps-4 d-none d-lg-block">
+                <button type="button" class="btn btn-sm p-0"><i class="fa fa-search"></i></button>
+            </div>
+        </div>
+    </nav>
+    <!-- Navbar End -->
+
+    <!-- Hero Section Start -->
+    <div class="hero-section">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8 text-center">
+                    <div class="icon-display mb-4">
+                        <i class="fas fa-briefcase"></i>
+                    </div>
+                    <h1 class="display-4 fw-bold mb-4">Join Meru Dairy Cooperative Union</h1>
+                    <p class="lead mb-4">Be part of Kenya's leading dairy organization, empowering farmers and delivering quality dairy products nationwide.</p>
+                    <a href="#opportunities" class="btn btn-light btn-lg px-5 py-3">View Current Openings</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Hero Section End -->
+
+    <!-- About Section Start -->
+    <div class="about-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-12">
+                    <h2 class="section-title text-center">About Meru Dairy Cooperative Union</h2>
+                    <p class="mb-4 text-center">Meru Dairy Cooperative Union is one of Kenya's premier dairy organizations, serving thousands of farmers across Meru County and beyond. For decades, we have been at the forefront of dairy farming innovation, quality milk production, and community development.</p>
+                    <p class="mb-4 text-center">Our mission is to empower local dairy farmers through sustainable practices, modern technology, and fair market access while providing consumers with the highest quality dairy products.</p>
+                    
+                    <div class="row mt-5">
+                        <div class="col-sm-6 col-lg-3 mb-4">
+                            <div class="value-box">
+                                <div class="value-icon">
+                                    <i class="fas fa-users"></i>
+                                </div>
+                                <h4>5,000+</h4>
+                                <p class="stat-label">Member Farmers</p>
+                            </div>
+                        </div>
+                        <div class="col-sm-6 col-lg-3 mb-4">
+                            <div class="value-box">
+                                <div class="value-icon">
+                                    <i class="fas fa-truck"></i>
+                                </div>
+                                <h4>50+</h4>
+                                <p class="stat-label">Collection Centers</p>
+                            </div>
+                        </div>
+                        <div class="col-sm-6 col-lg-3 mb-4">
+                            <div class="value-box">
+                                <div class="value-icon">
+                                    <i class="fas fa-industry"></i>
+                                </div>
+                                <h4>50,000L</h4>
+                                <p class="stat-label">Daily Processing</p>
+                            </div>
+                        </div>
+                        <div class="col-sm-6 col-lg-3 mb-4">
+                            <div class="value-box">
+                                <div class="value-icon">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                </div>
+                                <h4>47</h4>
+                                <p class="stat-label">Counties Served</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- About Section End -->
+
+    <!-- Job Opportunities Section Start -->
+    <div class="job-opportunities" id="opportunities">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12 text-center mb-5">
+                    <div class="icon-display mb-4">
+                        <i class="fas fa-search"></i>
+                    </div>
+                    <h2 class="section-title">Current Job Opportunities</h2>
+                    <p class="lead">Join our dedicated team and help us transform the dairy industry in Kenya</p>
+                </div>
+            </div>
+            
+            <div class="alert-notice">
+                <h5><i class="fas fa-info-circle me-2"></i>Important Notice</h5>
+                <p class="mb-0">We currently don't have any open positions. Please check back regularly or follow our social media for updates on new opportunities.</p>
+            </div>
+            
+            <!-- Job Listings will appear here when available -->
+            <div class="no-jobs">
+                <i class="fas fa-briefcase"></i>
+                <h3 class="mb-3">No Current Openings</h3>
+                <p class="mb-4">We don't have any job openings at the moment, but we're always looking for talented individuals to join our team.</p>
+                <p>Please check this page regularly for updates on new opportunities.</p>
+            </div>
+        </div>
+    </div>
+    <!-- Job Opportunities Section End -->
+
+    <!-- Updates Section Start -->
+    <div class="updates-section">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="social-updates">
+                        <div class="icon-display mb-4">
+                            <i class="fas fa-bell"></i>
+                        </div>
+                        <h3 class="section-title text-center">Stay Updated on Job Opportunities</h3>
+                        <p class="text-center mb-4">Keep checking our social media channels and website for the latest job openings and company news.</p>
+                        
+                        <div class="social-icons">
+                            <a href="#" class="social-icon">
+                                <i class="fab fa-facebook-f"></i>
+                            </a>
+                            <a href="#" class="social-icon">
+                                <i class="fab fa-twitter"></i>
+                            </a>
+                            <a href="#" class="social-icon">
+                                <i class="fab fa-linkedin-in"></i>
+                            </a>
+                            <a href="#" class="social-icon">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                        </div>
+                        
+                        <div class="mt-4">
+                            <p class="mb-3"><strong>How to stay informed:</strong></p>
+                            <ul class="list-unstyled">
+                                <li><i class="fas fa-check text-primary me-2"></i> Follow our social media accounts</li>
+                                <li><i class="fas fa-check text-primary me-2"></i> Check this page regularly</li>
+                                <li><i class="fas fa-check text-primary me-2"></i> Subscribe to our newsletter</li>
+                                <li><i class="fas fa-check text-primary me-2"></i> Register for job alerts</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Updates Section End -->
+
+    <!-- Footer Start -->
+    <div class="container-fluid footer mt-5 py-5 wow fadeIn" data-wow-delay="0.1s" style="background-color: #0d6efd !important;">
+        <div class="container py-5" style="background-color: #0d6efd !important;">
+            <div class="row g-5" style="background-color: #0d6efd !important;">
+                <div class="col-lg-3 col-md-6" style="background-color: #0d6efd !important;">
+                    <h5 class="text-white mb-4">Our Office</h5>
+                    <p class="mb-2 text-white"><i class="fa fa-map-marker-alt me-3"></i>Meru County, Kenya</p>
+                    <p class="mb-2 text-white"><i class="fa fa-phone-alt me-3"></i>+254 710 901 376</p>
+                    <p class="mb-2 text-white"><i class="fa fa-envelope me-3"></i>info@merudairy.co.ke</p>
+                    <div class="d-flex pt-3">
+                        <a class="btn btn-square btn-light rounded-circle me-2" href=""><i class="fab fa-twitter"></i></a>
+                        <a class="btn btn-square btn-light rounded-circle me-2" href=""><i class="fab fa-facebook-f"></i></a>
+                        <a class="btn btn-square btn-light rounded-circle me-2" href=""><i class="fab fa-youtube"></i></a>
+                        <a class="btn btn-square btn-light rounded-circle me-2" href=""><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6" style="background-color: #0d6efd !important;">
+                    <h5 class="text-white mb-4">Quick Links</h5>
+                    <a class="btn btn-link text-white" href="about.html">About Us</a>
+                    <a class="btn btn-link text-white" href="contact.html">Contact Us</a>
+                    <a class="btn btn-link text-white" href="service.html">Our Services</a>
+                    <a class="btn btn-link text-white" href="">Terms & Condition</a>
+                    <a class="btn btn-link text-white" href="">Support</a>
+                </div>
+                <div class="col-lg-3 col-md-6" style="background-color: #0d6efd !important;">
+                    <h5 class="text-white mb-4">Business Hours</h5>
+                    <p class="mb-1 text-white">Monday - Friday</p>
+                    <h6 class="text-white">08:00 am - 05:00 pm</h6>
+                    <p class="mb-1 text-white">Saturday</p>
+                    <h6 class="text-white">09:00 am - 01:00 pm</h6>
+                    <p class="mb-1 text-white">Sunday</p>
+                    <h6 class="text-white">Closed</h6>
+                </div>
+                <div class="col-lg-3 col-md-6" style="background-color: #0d6efd !important;">
+                    <h5 class="text-white mb-4">Newsletter</h5>
+                    <p class="text-white">Don't miss our updates. Subscribe to our newsletter today.</p>
+                    <div class="position-relative w-100">
+                        <input class="form-control bg-light w-100 py-3 ps-4 pe-5" type="text" placeholder="Your email">
+                        <button type="button" class="btn btn-light py-2 position-absolute top-0 end-0 mt-2 me-2">SignUp</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Footer End -->
+
+    <!-- Copyright Start -->
+    <div class="container-fluid copyright py-4" style="background-color: #2d3748 !important;">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6 text-center text-md-start mb-3 mb-md-0 text-white">
+                    &copy; <a class="fw-semi-bold text-white" href="#">Meru Dairy Cooperative Union</a>, All Right Reserved.
+                </div>
+                <div class="col-md-6 text-center text-md-end text-white">
+                    <!-- Additional content can go here -->
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Copyright End -->
+
+    <!-- JavaScript Libraries -->
+    <script src="js/jquery-3.4.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/wow/wow.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/waypoints/waypoints.min.js"></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+    <script src="lib/counterup/counterup.min.js"></script>
+    <script src="lib/parallax/parallax.min.js"></script>
+    <script src="lib/lightbox/js/lightbox.min.js"></script>
+
+    <!-- Template Javascript -->
+    <script src="js/main.js"></script>
+</body>
+</html>
