@@ -1,0 +1,20 @@
+{
+    "name": "merudairy/newsite",
+    "description": "A new version of Merudairy <Mount Kenya Milk Ltd> developed by Joses Mutethia - A student intern",
+    "type": "project",
+    "license": "proprietary",
+    "autoload": {
+        "psr-4": {
+            "Merudairy\\Newsite\\": "./"
+        }
+    },
+    "authors": [
+        {
+            "name": "Mount Kenya Milk",
+            "email": "devs@merudairy.co.ke"
+        }
+    ],
+    "require": {
+        "sigawa/mvc-core": "^1.2"
+    }
+}
