@@ -12,9 +12,29 @@ class FrontendNavController extends Controller
         $this->setLayout('main');
         return $this->render('frontend/home');
     }
-    public function about(Request $request, Response $response) {
+    public function about (Request $request, Response $response) {
         $this->setLayout('main');
         return $this->render('frontend/about');
     }
+        public function products(Request $request, Response $response) {
+        $this->setLayout('main');
+        return $this->render('frontend/products');
+    }
+       public function CSR(Request $request, Response $response) {
+        $this->setLayout('main');
+        return $this->render('frontend/CSR');
+    }
+          public function Features(Request $request, Response $response) {
+        $this->setLayout('main');
+        return $this->render('frontend/Features');
+    }
+          public function contact(Request $request, Response $response) {
+        $this->setLayout('main');
+        return $this->render('frontend/contact');
+    }
+         public function careers(Request $request, Response $response) {
+        $this->setLayout('main');
+        return $this->render('frontend/careers');
+    }
+    }
 
-}
