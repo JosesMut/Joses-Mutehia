@@ -14,7 +14,7 @@
                     <div class="container">
                         <div class="row justify-content-center">
                             <div class="col-lg-8 text-center">
-                                <a href="product.html" class="btn rounded-pill py-3 px-5"
+                                <a href="/products" class="btn rounded-pill py-3 px-5"
                                     style="background-color: #0d6efd; border-color: #0d6efd; color: white;">
                                     Explore More
                                 </a>
@@ -29,7 +29,7 @@
                     <div class="container">
                         <div class="row justify-content-end">
                             <div class="col-lg-8 text-end">
-                                <a href="product.html" class="btn rounded-pill py-3 px-5"
+                                <a href="/products" class="btn rounded-pill py-3 px-5"
                                     style="background-color: #0d6efd; border-color: #0d6efd; color: white;">
                                     Explore More
                                 </a>
@@ -81,7 +81,7 @@
                  </p>
 
                  <a
-                     href="/About"
+                     href="/about"
                      class="btn rounded-pill py-3 px-5 animated slideInLeft"
                      style="
                 background-color: #0d6efd;
@@ -164,8 +164,8 @@
               variety of yogurt
             </p>
             <a
-             l
-              class="btn rounded-pill py-3 px-5 animated slideInLeft"
+                href="Features" 
+               class="btn rounded-pill py-3 px-5 animated slideInLeft"
               style="
                 background-color: #0d6efd;
                 border-color: #0d6efd;
