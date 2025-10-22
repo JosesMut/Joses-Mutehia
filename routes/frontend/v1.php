@@ -10,3 +10,4 @@ $router->get('/CSR', [FrontendNavController::class, 'CSR']);
 $router->get('/contact', [FrontendNavController::class, 'contact']);
 $router->get('/Careers', [FrontendNavController::class, 'Careers']);
 $router->get('/Features', [FrontendNavController::class, 'Features']);
+$router->get('/Birthday Nominations', [FrontendNavController::class, 'Birthday Nominations']);

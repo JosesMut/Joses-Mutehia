@@ -350,6 +350,7 @@
                 <a href="/contact" class="nav-item nav-link">Contact</a>
                 
                 <a href="/Careers" class="nav-item nav-link active">Careers</a>
+                 <a href="/BirthdayNominations" class="nav-item nav-link active">Birthday Nominations</a>
             </div>
             <div class="border-start ps-4 d-none d-lg-block"></div>
         </div>

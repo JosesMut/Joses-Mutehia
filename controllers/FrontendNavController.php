@@ -36,5 +36,9 @@ class FrontendNavController extends Controller
         $this->setLayout('main');
         return $this->render('frontend/careers');
     }
+    public function BirthdayNominations(Request $request, Response $response) {
+        $this->setLayout('main');
+        return $this->render('frontend/Birthday Nominations');
+    }
     }
 
